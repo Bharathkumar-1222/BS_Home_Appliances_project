@@ -1,0 +1,1 @@
+# BS_Home_Appliances_project
